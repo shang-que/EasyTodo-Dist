@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.3",
-    "url":  "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.2.3/EasyTodo-v1.2.3-win-x64.zip",
-    "urlSelfContained":  "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.2.3/EasyTodo-v1.2.3-win-x64-selfcontained.zip",
-    "sha256":  "5b7834e32e9802afd7eacdb83e7ff3d751c8ed36d5a1b1ea9c4d9152095d26b8",
-    "sha256SelfContained":  "b26bf151c0b0e14c76558e1ea4ba8d06ec1f8a8bff2dfc402dc720a26d48c3b3",
-    "notes":  "v1.2.3"
+    "version":  "1.2.4",
+    "url":  "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.2.4/EasyTodo-v1.2.4-win-x64.zip",
+    "urlSelfContained":  "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.2.4/EasyTodo-v1.2.4-win-x64-selfcontained.zip",
+    "sha256":  "14947e4af60541766d5b4c23025bac9cdc628a094b4531c6fb866d3c9e094967",
+    "sha256SelfContained":  "644edd884ddec854bb7fec9aa179d76b45679acc1ca4bd7ae3858f4c8e0758ff",
+    "notes":  "快捷键设置改为整行样式：左文字右键位框，去掉说明小字，所有键位框统一等宽"
 }
