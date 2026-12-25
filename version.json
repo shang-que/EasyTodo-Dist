@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.4",
-    "url":  "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.2.4/EasyTodo-v1.2.4-win-x64.zip",
-    "urlSelfContained":  "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.2.4/EasyTodo-v1.2.4-win-x64-selfcontained.zip",
-    "sha256":  "14947e4af60541766d5b4c23025bac9cdc628a094b4531c6fb866d3c9e094967",
-    "sha256SelfContained":  "644edd884ddec854bb7fec9aa179d76b45679acc1ca4bd7ae3858f4c8e0758ff",
-    "notes":  "快捷键设置改为整行样式：左文字右键位框，去掉说明小字，所有键位框统一等宽"
+    "version":  "1.2.5",
+    "url":  "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.2.5/EasyTodo-v1.2.5-win-x64.zip",
+    "urlSelfContained":  "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.2.5/EasyTodo-v1.2.5-win-x64-selfcontained.zip",
+    "sha256":  "0ec56c16f9c049db8282630c13b2359e9145e690077dcc7cfec00d4ac0bed341",
+    "sha256SelfContained":  "74addb2a6f18d88e41cdf1448715733a89924e2027cc743882765822b736c16a",
+    "notes":  "设置窗口开着时，主窗口的关闭按钮/Alt+F4/任务栏关闭都不再生效，改成把设置窗提到前面，避免误点后设置窗孤零零留在桌面上"
 }
