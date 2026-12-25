@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.2",
-    "url":  "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.2.2/EasyTodo-v1.2.2-win-x64.zip",
-    "urlSelfContained":  "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.2.2/EasyTodo-v1.2.2-win-x64-selfcontained.zip",
-    "sha256":  "22bd04444a263ef972cd6f4bea9e9d5917f7d07a95cb7115557a0a30a89f9334",
-    "sha256SelfContained":  "af3b21e9509450d1868faf73487c3a6ee2c309569024f13a1d7f608adc2d0e81",
-    "notes":  "月视图日期改为格子居中大号背景数字，腾出顶部空间放任务；非本月日期加深可辨"
+    "version":  "1.2.3",
+    "url":  "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.2.3/EasyTodo-v1.2.3-win-x64.zip",
+    "urlSelfContained":  "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.2.3/EasyTodo-v1.2.3-win-x64-selfcontained.zip",
+    "sha256":  "703ad547794087416391bc122a15af03dedbbe46c385892c44fe40355328c1fd",
+    "sha256SelfContained":  "0efb8f8a32de446df0bc7e221879d31af58d2e2139026746e40523072cb9893f",
+    "notes":  "更新源改到公仓 Release 的 latest 直链，检查更新不再受 raw 的 5 分钟缓存影响"
 }
