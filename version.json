@@ -1,8 +1,8 @@
 {
-  "version": "1.2.2",
-  "url": "https://raw.githubusercontent.com/shang-que/EasyTodo-Dist/main/EasyTodo-v1.2.2-win-x64.zip",
-  "urlSelfContained": "https://raw.githubusercontent.com/shang-que/EasyTodo-Dist/main/EasyTodo-v1.2.2-win-x64-selfcontained.zip",
-  "sha256": "c8217107e951912865a05061d51e0f25c9468416e427a780023723a18b96511e",
-  "sha256SelfContained": "131be160422dfd909a60ad3180f25a1a8ddf66b05fedf0469627afb8660503eb",
-  "notes": "月视图日期改为格子居中大号背景数字，腾出顶部空间放任务；非本月日期加深可辨"
+    "version":  "1.2.2",
+    "url":  "https://raw.githubusercontent.com/shang-que/EasyTodo-Dist/main/EasyTodo-v1.2.2-win-x64.zip",
+    "urlSelfContained":  "https://raw.githubusercontent.com/shang-que/EasyTodo-Dist/main/EasyTodo-v1.2.2-win-x64-selfcontained.zip",
+    "sha256":  "f0738c9c93f4583d04b1a0388cda037149aba2db129eb0dc362497f9807db5b2",
+    "sha256SelfContained":  "d392a948266a56ec8f6d009b07df9556079ba19fa33629e92d5a96639775006d",
+    "notes":  "v1.2.2"
 }
