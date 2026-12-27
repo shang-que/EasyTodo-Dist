@@ -1,8 +1,8 @@
 {
-    "version":  "1.3.0",
-    "url":  "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.3.0/EasyTodo-v1.3.0-win-x64.zip",
-    "urlSelfContained":  "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.3.0/EasyTodo-v1.3.0-win-x64-selfcontained.zip",
-    "sha256":  "29e05b9e2214735c56b344939592d54ca1f3a8a66528d2dcc464e9a9ad88efdb",
-    "sha256SelfContained":  "ad366618e74bef7ef29a710cadf45e3cbc1f88fa542305ad1aacfc2fcf5606e0",
-    "notes":  "v1.3.0"
+  "version": "1.3.2",
+  "url": "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.3.2/EasyTodo-v1.3.2-win-x64.zip",
+  "urlSelfContained": "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.3.2/EasyTodo-v1.3.2-win-x64-selfcontained.zip",
+  "sha256": "04776106fec4a830ec630df267e02f2bf4aa760e9d7f347c41ba379b332ca372",
+  "sha256SelfContained": "451493b74f74281f2cd86d8db961699951e1a9391cb1f9562663cec90aa33897",
+  "notes": "Alt+Q：Ctrl+回车交给 AI 解析；AI 解析支持重复提醒与起止日期，过滤占位符；任务行三角改竖条色块、勾选框左对齐；子任务右键可移出子任务"
 }
