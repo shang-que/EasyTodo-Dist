@@ -1,8 +1,8 @@
 {
-  "version": "1.3.14",
-  "url": "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.3.14/EasyTodo-v1.3.14-win-x64.zip",
-  "urlSelfContained": "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.3.14/EasyTodo-v1.3.14-win-x64-selfcontained.zip",
-  "sha256": "99a1aec4fb04f6db03bb2994269c916938f857da5d12719d78e8c2c9045bfe47",
-  "sha256SelfContained": "eba25096be4ecff1c6a463aa8d9a6dbb6d8a2136be14ce3c49152597fb987a80",
-  "notes": "浮窗液态玻璃改为 GPU 原生渲染管线：Windows Graphics Capture 实时抓屏 + D3D11 + DirectComposition 交换链 + HLSL 着色器，拖动/移动时玻璃背景跟手实时变化，不再卡顿"
+  "version": "1.3.15",
+  "url": "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.3.15/EasyTodo-v1.3.15-win-x64.zip",
+  "urlSelfContained": "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.3.15/EasyTodo-v1.3.15-win-x64-selfcontained.zip",
+  "sha256": "e04cdc7b885e08bb7d0d4e6a35ff65016504100dd879e46358e2bc386534856c",
+  "sha256SelfContained": "3f8a1edf5905dfb3a78943278f2b542b4761a4d1b1a6fee633b6470fe037e543",
+  "notes": "修复：GPU 玻璃模式下浮窗点不中、拖不动（分层窗口透明像素会把鼠标透传，给面板垫了 alpha=1/255 的隐形命中底）"
 }
