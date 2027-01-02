@@ -1,8 +1,8 @@
 {
-  "version": "1.3.13",
-  "url": "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.3.13/EasyTodo-v1.3.13-win-x64.zip",
-  "urlSelfContained": "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.3.13/EasyTodo-v1.3.13-win-x64-selfcontained.zip",
-  "sha256": "049c51324c6236292e60a775298b148140a39c1ba9c2d73b3a749f22b2883057",
-  "sha256SelfContained": "bf1f75de92aaf3feb8cad047414658b09fb802ab10dc0ba66bf6235441b7ccfa",
-  "notes": "v1.3.13"
+  "version": "1.3.14",
+  "url": "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.3.14/EasyTodo-v1.3.14-win-x64.zip",
+  "urlSelfContained": "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.3.14/EasyTodo-v1.3.14-win-x64-selfcontained.zip",
+  "sha256": "99a1aec4fb04f6db03bb2994269c916938f857da5d12719d78e8c2c9045bfe47",
+  "sha256SelfContained": "eba25096be4ecff1c6a463aa8d9a6dbb6d8a2136be14ce3c49152597fb987a80",
+  "notes": "浮窗液态玻璃改为 GPU 原生渲染管线：Windows Graphics Capture 实时抓屏 + D3D11 + DirectComposition 交换链 + HLSL 着色器，拖动/移动时玻璃背景跟手实时变化，不再卡顿"
 }
