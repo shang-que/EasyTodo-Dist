@@ -1,8 +1,8 @@
 {
-  "version": "1.3.12",
-  "url": "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.3.12/EasyTodo-v1.3.12-win-x64.zip",
-  "urlSelfContained": "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.3.12/EasyTodo-v1.3.12-win-x64-selfcontained.zip",
-  "sha256": "107a0ad41df72f03531a3e7d3ea438a5f2e0232cc8a0451a02e668d259a37c7e",
-  "sha256SelfContained": "d17505e71139b6182bf6adbd7f4606b13616147e667921b2640e7bbad997f430",
-  "notes": "v1.3.12"
+  "version": "1.3.13",
+  "url": "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.3.13/EasyTodo-v1.3.13-win-x64.zip",
+  "urlSelfContained": "https://github.com/shang-que/EasyTodo-Dist/releases/download/v1.3.13/EasyTodo-v1.3.13-win-x64-selfcontained.zip",
+  "sha256": "049c51324c6236292e60a775298b148140a39c1ba9c2d73b3a749f22b2883057",
+  "sha256SelfContained": "bf1f75de92aaf3feb8cad047414658b09fb802ab10dc0ba66bf6235441b7ccfa",
+  "notes": "v1.3.13"
 }
